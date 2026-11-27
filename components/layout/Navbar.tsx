@@ -5,14 +5,14 @@ export default function Navbar() {
           Terence Wong<span className="text-violet-400">.</span>
         </a>
 
-        <div className="hidden items-center gap-8 text-sm">
-          <a href="#work" className="hover:text-white">Work</a>
-          <a href="#about" className="hover:text-white">About</a>
-          <a href="#skills" className="hover:text-white">Skills</a>
-          <a href="#contact" className="hover:text-white">Contact</a>
+        <div className="hidden items-center gap-8 text-sm md:flex">
+          <a href="#work" className="hover:text-violet-400">Work</a>
+          <a href="#about" className="hover:text-violet-400">About</a>
+          <a href="#skills" className="hover:text-violet-400">Skills</a>
+          <a href="#contact" className="hover:text-violet-400">Contact</a>
         </div>
 
-        <a href="#contact" className="hover:text-white">
+        <a href="#contact" className="hover:text-violet-400">
           Let&apos;s talk ↗
         </a>
       </nav>
