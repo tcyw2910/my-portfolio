@@ -1,3 +1,5 @@
+import Reveal from "../ui/Reveal";
+
 const skills = [
     {
         category: "Frontend",
@@ -21,23 +23,27 @@ export default function Skills() {
             </p>
 
             <div className="grid gap-8 md:grid-cols-3 mt-12">
-                {skills.map((skill) => (
-                    <div key={skill.category}>
-                        <h3 className="text-xl font-semibold">
-                            {skill.category}
-                        </h3>
+                
+                {skills.map((skill, index) => (
+                    <Reveal key={skill.category} delay={index * 0.2}>
+                        <div>
+                            <h3 className="text-xl font-semibold">
+                                {skill.category}
+                            </h3>
 
-                        <div className="flex flex-wrap gap-2 mt-4 justify-center">
-                            {skill.skills.map((item) => (
-                                <span
-                                    key={item}
-                                    className="rounded-full border border-white/10 bg-white/10 px-4 py-2 text-sm text-gray-300"
-                                >
-                                    {item}
-                                </span>
-                            ))}
+                            <div className="flex flex-wrap gap-2 mt-4 justify-center">
+                                {skill.skills.map((item) => (
+                                    <span
+                                        key={item}
+                                        className="rounded-full border border-white/10 bg-white/10 px-4 py-2 text-sm text-gray-300"
+                                    >
+                                        {item}
+                                    </span>
+                                ))}
+                            </div>
                         </div>
-                    </div>
+                    </Reveal>
+                    
                 ))}
             </div>
         </section>
