@@ -1,4 +1,5 @@
 import ProjectCard from "../ui/ProjectCard";
+import Reveal from "../ui/Reveal";
 
 const projects = [
     {
@@ -30,19 +31,23 @@ const projects = [
 export default function Projects() {
     return (
         <section id="work" className="mx-auto max-w-7xl px-6 py-32">
-          <p className="text-sm tracking-[0.3em] text-violet-400">Some of my work</p>
+            <Reveal>
+                <p className="text-sm tracking-[0.3em] text-violet-400">Some of my work</p>
 
-          <h2 className="mt-4 text-4xl font-semibold md:text-6xl">Projects that demonstrate my skills.</h2>
+                <h2 className="mt-4 text-4xl font-semibold md:text-6xl">Projects that demonstrate my skills.</h2>
+            </Reveal>
+          
 
-          <div className="mt-12 grid gap-6 md:grid-cols-2">
-            {projects.map((project) => (
-                <ProjectCard 
-                    key={project.title}
-                    {...project}
-                />
-            ))}
+            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                {projects.map((project, index) => (
+                    <ProjectCard 
+                        key={project.title}
+                        {...project}
+                        index={index}
+                    />
+                ))}
 
-          </div>
+            </div>
       </section>
     );
 }

@@ -1,3 +1,7 @@
+"use client";
+
+import { motion } from "motion/react";
+
 type ProjectCardProps = {
     title: string;
     subject: string;
@@ -5,11 +9,16 @@ type ProjectCardProps = {
     skills: string[];
     githubUrl: string;
     liveUrl: string;
+    index: number;
 }
 
-export default function ProjectCard({ title, subject, description, skills, githubUrl, liveUrl }: ProjectCardProps) {
+export default function ProjectCard({ title, subject, description, skills, githubUrl, liveUrl, index}: ProjectCardProps) {
     return (
-        <article 
+        <motion.article
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true , amount: 0.2 }}
+            transition={{ duration: 0.5, delay: index * 0.2 }} 
             className="rounded-2xl border border-white/10 bg-white/5 p-6 transition duration-300 hover:-translate-y-1 hover:border-violet-400/50 hover:bg-white/[0.07]"
         >
             <div className="flex aspect-video items-center justify-center rounded-xl bg-gradient-to-br from-violet-400/10 to-slate-400/20">
@@ -56,6 +65,6 @@ export default function ProjectCard({ title, subject, description, skills, githu
                     Live Demo ↗
                 </a>
             </div>
-        </article>
+        </motion.article>
     )
 }
