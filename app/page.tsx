@@ -8,7 +8,7 @@ import Footer from "@/components/layout/Footer";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#0b0b10] text-white">
+    <main className="min-h-screen w-full text-white">
     
       {/* Navigation */}
       <Navbar />

@@ -1,7 +1,6 @@
 import { Mail } from "lucide-react";
 import { SiGithub } from "react-icons/si";
 import { FaLinkedin } from "react-icons/fa";
-import Button from "../ui/Button";
 import Reveal from "../ui/Reveal";
 
 export default function Contact() {
@@ -18,10 +17,13 @@ export default function Contact() {
 			</Reveal>
 			
 			<Reveal delay={0.2}>
-				<Button href="mailto:tcyw2910@gmail.com">
+				<a
+					href="mailto:tcyw2910@gmail.com"
+					className="inline-flex items-center gap-2 rounded-full bg-violet-500 px-7 py-4 mt-8 font-medium transition hover:bg-violet-400"
+				>
 					<Mail size={18} />
 					Contact me
-				</Button>
+				</a>
 			</Reveal>
 			
 			<Reveal delay={0.4}>
